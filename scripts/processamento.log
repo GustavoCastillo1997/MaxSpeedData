@@ -1,0 +1,67 @@
+2025-06-16 08:49:58,769 - INFO - Iniciando processamento de 3 arquivos
+2025-06-16 08:49:58,769 - INFO - Processando arquivo 1/3: C:\Users\Gustavo\OneDrive - APCBRH\Documentos\maxspeed\vix_1.xlsx
+2025-06-16 08:50:39,767 - INFO - Iniciando processamento de 3 arquivos
+2025-06-16 08:50:39,767 - INFO - Processando arquivo 1/3: C:\Users\Gustavo\OneDrive - APCBRH\Documentos\maxspeed\vix_1.xlsx
+2025-06-16 09:12:38,192 - INFO - Checkpoint salvo: file_index=0 row_index=500
+2025-06-16 09:30:06,387 - INFO - Checkpoint salvo: file_index=0 row_index=1000
+2025-06-16 09:46:46,068 - INFO - Checkpoint salvo: file_index=0 row_index=1500
+2025-06-16 10:04:09,685 - INFO - Checkpoint salvo: file_index=0 row_index=2000
+2025-06-16 10:24:21,542 - INFO - Checkpoint salvo: file_index=0 row_index=2500
+2025-06-16 10:41:47,631 - INFO - Checkpoint salvo: file_index=0 row_index=3000
+2025-06-16 11:01:29,081 - INFO - Checkpoint salvo: file_index=0 row_index=3500
+2025-06-16 11:21:51,164 - INFO - Checkpoint salvo: file_index=0 row_index=4000
+2025-06-16 12:44:30,702 - ERROR - Overpass error lat=-5.491628 lon=-37.24403 -> ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-06-16 12:51:35,831 - INFO - Checkpoint salvo: file_index=0 row_index=4500
+2025-06-16 13:09:04,515 - INFO - Checkpoint salvo: file_index=0 row_index=5000
+2025-06-16 13:26:21,530 - INFO - Checkpoint salvo: file_index=0 row_index=5500
+2025-06-16 13:43:19,663 - INFO - Checkpoint salvo: file_index=0 row_index=6000
+2025-06-16 14:00:50,207 - INFO - Checkpoint salvo: file_index=0 row_index=6500
+2025-06-16 14:18:57,434 - INFO - Checkpoint salvo: file_index=0 row_index=7000
+2025-06-16 14:35:55,563 - INFO - Checkpoint salvo: file_index=0 row_index=7500
+2025-06-16 14:53:40,114 - INFO - Checkpoint salvo: file_index=0 row_index=8000
+2025-06-16 15:10:21,200 - INFO - Checkpoint salvo: file_index=0 row_index=8500
+2025-06-16 15:26:57,823 - INFO - Checkpoint salvo: file_index=0 row_index=9000
+2025-06-16 15:43:42,099 - INFO - Checkpoint salvo: file_index=0 row_index=9500
+2025-06-16 16:01:00,885 - INFO - Checkpoint salvo: file_index=1 row_index=0
+2025-06-16 16:01:00,887 - INFO - Arquivo C:\Users\Gustavo\OneDrive - APCBRH\Documentos\maxspeed\vix_1.xlsx processado e salvo.
+2025-06-16 16:01:00,887 - INFO - Processando arquivo 2/3: C:\Users\Gustavo\OneDrive - APCBRH\Documentos\maxspeed\vix_2.xlsx
+2025-06-16 16:17:55,348 - INFO - Checkpoint salvo: file_index=1 row_index=500
+2025-06-17 07:58:23,127 - INFO - Iniciando processamento de 2 arquivos
+2025-06-17 07:58:23,128 - INFO - Processando arquivo 2/2: C:\Users\Gustavo\OneDrive - APCBRH\Documentos\maxspeed\vix_3.xlsx
+2025-06-17 08:16:14,478 - INFO - Checkpoint salvo: file_index=1 row_index=1000
+2025-06-17 08:34:21,530 - INFO - Checkpoint salvo: file_index=1 row_index=1500
+2025-06-17 08:51:33,484 - INFO - Checkpoint salvo: file_index=1 row_index=2000
+2025-06-17 09:09:39,622 - INFO - Checkpoint salvo: file_index=1 row_index=2500
+2025-06-17 09:28:01,718 - INFO - Checkpoint salvo: file_index=1 row_index=3000
+2025-06-17 09:45:44,274 - INFO - Checkpoint salvo: file_index=1 row_index=3500
+2025-06-17 10:05:08,445 - INFO - Checkpoint salvo: file_index=1 row_index=4000
+2025-06-17 10:14:47,274 - ERROR - Overpass error lat=-5.2524133 lon=-37.383232 -> HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000021284055CD0>: Failed to resolve 'overpass-api.de' ([Errno 11001] getaddrinfo failed)"))
+2025-06-17 10:27:22,726 - INFO - Checkpoint salvo: file_index=1 row_index=4500
+2025-06-17 10:45:56,642 - INFO - Checkpoint salvo: file_index=1 row_index=5000
+2025-06-17 11:00:43,141 - ERROR - Overpass error lat=-5.516145 lon=-37.490204 -> 504 Server Error: Gateway Timeout for url: https://overpass-api.de/api/interpreter
+2025-06-17 11:05:02,109 - ERROR - Overpass error lat=-5.2238116 lon=-37.367218 -> 429 Client Error: Too Many Requests for url: https://overpass-api.de/api/interpreter
+2025-06-17 11:07:57,358 - INFO - Checkpoint salvo: file_index=1 row_index=5500
+2025-06-17 11:28:30,215 - INFO - Checkpoint salvo: file_index=1 row_index=6000
+2025-06-17 11:48:39,666 - INFO - Checkpoint salvo: file_index=1 row_index=6500
+2025-06-17 12:10:21,299 - INFO - Checkpoint salvo: file_index=1 row_index=7000
+2025-06-17 12:20:17,981 - ERROR - Overpass error lat=-5.2436934 lon=-37.379288 -> 504 Server Error: Gateway Timeout for url: https://overpass-api.de/api/interpreter
+2025-06-17 12:32:11,165 - INFO - Checkpoint salvo: file_index=1 row_index=7500
+2025-06-17 13:00:05,791 - ERROR - Overpass error lat=-5.2491035 lon=-37.38178 -> 504 Server Error: Gateway Timeout for url: https://overpass-api.de/api/interpreter
+2025-06-17 13:00:29,741 - ERROR - Overpass error lat=-5.2206883 lon=-37.365803 -> 429 Client Error: Too Many Requests for url: https://overpass-api.de/api/interpreter
+2025-06-17 13:08:08,726 - ERROR - Overpass error lat=-5.2496834 lon=-37.382 -> 429 Client Error: Too Many Requests for url: https://overpass-api.de/api/interpreter
+2025-06-17 13:15:30,721 - INFO - Checkpoint salvo: file_index=1 row_index=8000
+2025-06-17 13:35:22,087 - INFO - Checkpoint salvo: file_index=1 row_index=8500
+2025-06-17 13:53:18,168 - INFO - Checkpoint salvo: file_index=1 row_index=9000
+2025-06-17 14:12:01,637 - INFO - Checkpoint salvo: file_index=1 row_index=9500
+2025-06-17 14:29:27,153 - INFO - Checkpoint salvo: file_index=1 row_index=10000
+2025-06-17 14:47:04,314 - INFO - Checkpoint salvo: file_index=1 row_index=10500
+2025-06-17 15:03:43,480 - INFO - Checkpoint salvo: file_index=1 row_index=11000
+2025-06-17 15:21:04,551 - INFO - Checkpoint salvo: file_index=1 row_index=11500
+2025-06-17 15:37:18,096 - INFO - Checkpoint salvo: file_index=1 row_index=12000
+2025-06-17 15:39:18,486 - ERROR - Overpass error lat=-5.5113416 lon=-37.4948 -> 504 Server Error: Gateway Timeout for url: https://overpass-api.de/api/interpreter
+2025-06-17 15:55:04,864 - INFO - Checkpoint salvo: file_index=1 row_index=12500
+2025-06-17 16:14:51,588 - INFO - Checkpoint salvo: file_index=1 row_index=13000
+2025-06-17 16:32:48,071 - INFO - Checkpoint salvo: file_index=1 row_index=13500
+2025-06-17 16:38:04,070 - INFO - Checkpoint salvo: file_index=2 row_index=0
+2025-06-17 16:38:04,070 - INFO - Arquivo C:\Users\Gustavo\OneDrive - APCBRH\Documentos\maxspeed\vix_3.xlsx processado e salvo.
+2025-06-17 16:38:04,070 - INFO - Processamento finalizado!
